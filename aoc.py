@@ -13,10 +13,18 @@ def fetch_webpage_content_with_cookies(url, session_cookie):
     if not url.startswith('https://'):
         return "Error: URL must start with 'https://'"
     
-    headers = {"Cookie": f"session={session_cookie}"}
+    # Add a User-Agent and include the session cookie in headers.
+    headers = {
+        "Cookie": f"session={session_cookie}",
+        "User-Agent": "advent-of-code-fetcher/1.0 (+https://github.com)"
+    }
     try:
         response = requests.get(url, headers=headers)
-        response.raise_for_status()  # Raise an exception for HTTP errors
+        # If the server returned a non-200, return a descriptive error including a small
+        # snippet of the response body to help debugging (don't dump huge pages).
+        if response.status_code != 200:
+            snippet = response.text[:1000].strip()
+            return f"Error: Unable to fetch the webpage. Status: {response.status_code}. Response snippet: {snippet}"
         return response.text
     except requests.exceptions.RequestException as e:
         return f"Error: Unable to fetch the webpage. Details: {str(e)}"
@@ -30,22 +38,28 @@ def inputing(year=2024, day=1):
     # Fetch webpage content
     content = fetch_webpage_content_with_cookies(url, session_cookie)
 
-    #strip useless lines at the end of the file
+    # Strip whitespace
     content = content.strip()
 
-    # Create directory if it doesn't exist
+    # If the fetch returned an error message, print it and don't write the file(s).
+    if content.startswith("Error:"):
+        print(f"Skipping write for {year}/{day}/input.txt — {content}")
+        return content
+
+    # Create directory if it doesn't exist and write the fetched input.
     os.makedirs(f'{year}/{day}', exist_ok=True)
 
     # Write content to the file, replacing it if it already exists
     with open(f'{year}/{day}/input.txt', 'w') as file:
         file.write(content)
 
+    # Ensure helper files exist
     with open(f'{year}/{day}/ss.py', 'w') as f:
         f.close()
 
     with open(f'{year}/{day}/gs.py', 'w') as f:
         f.close()
-        
+
     return content
 
 def outputing(year=2024, day=1, part=1, answer=None):
@@ -91,5 +105,8 @@ def outputing(year=2024, day=1, part=1, answer=None):
         return f"Error: Unable to submit the answer. Details: {str(e)}"
     
 
-inputing(year=2016, day=1)
+for day in range(2, 13):
+    print(f"Fetching input for day {day}...")
+    inputing(year=2025, day=day)
+
 #print(outputing(year=2015, day=13, part=1, answer=822))
