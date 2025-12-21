@@ -1,0 +1,1 @@
+# No Gold challenge on the 25th of December

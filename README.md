@@ -1,32 +1,31 @@
-# Advent of Code 🎄
+# Advent of Code 🎄 — Solutions & Progress
 
-Welcome to my repository for **Advent of Code** solutions!  
-Advent of Code is an annual programming challenge that takes place every December, offering a series of fun and thought-provoking puzzles. This repository contains my personal solutions, showcasing my progress over the years.
+This repository contains my Advent of Code solutions organized by year and day. Each year folder (e.g. `2024/1/`) holds solution scripts and input files. Per-year README files contain a short summary and a `progress.png` placeholder for a progress screenshot from the official Advent of Code website.
 
-## Progress Overview
+## Year snapshot
 
-| Year  | Completion Status | Link to Solutions                        |
-|-------|--------------------|------------------------------------------|
-| 2015  | ⭐ 25/25 ⭐       | [Solutions for 2015](https://github.com/TheoHorn/advent-of-code/tree/main/2015) |
-| 2016  | ⭐ 7/25            | [Solutions for 2016](https://github.com/TheoHorn/advent-of-code/tree/main/2016) |                                         |
-| 2017  | ❌ 0/25            |                                          |
-| 2018  | ❌ 0/25            |                                          |
-| 2019  | ❌ 0/25            |                                          |
-| 2020  | ❌ 0/25            |                                          |
-| 2021  | ❌ 0/25            |                                          |
-| 2022  | ❌ 0/25            |                                          |
-| 2023  | ⭐ 19/25           | [Solutions for 2023](https://github.com/TheoHorn/advent-of-code/tree/main/2023) |
-| 2024  | ⭐ 19/19           | [Solutions for 2024](https://github.com/TheoHorn/advent-of-code/tree/main/2024) |
+| Year | Days done | Stars (max) |
+|------:|:---------:|:-----------:|
+| 2015 | 25/25 | 25.0 / 25.0 |
+| 2016 | 10/25 | 10.0 / 25.0 |
+| 2017 | 0/25  | 0.0 / 25.0 |
+| 2018 | 0/25  | 0.0 / 25.0 |
+| 2019 | 0/25  | 0.0 / 25.0 |
+| 2020 | 0/25  | 0.0 / 25.0 |
+| 2021 | 0/25  | 0.0 / 25.0 |
+| 2022 | 0/25  | 0.0 / 25.0 |
+| 2023 | 17/25 | 17.0 / 25.0 |
+| 2024 | 25/25 | 25.0 / 25.0 |
+| 2025 | 3/25  | 3.0 / 25.0 |
 
-## Repository Highlights
-- Each year's solutions are organized into separate directories for clarity and accessibility.
-- Solutions are written mainly in [Python](https://github.com/TheoHorn/advent-of-code), but you could find some funny ones (Java, C,e tc.).  
-- This repository will be updated as I tackle new challenges and complete more puzzles.
+Quick links: [2015](./2015/) • [2016](./2016/) • [2017](./2017/) • [2018](./2018/) • [2019](./2019/) • [2020](./2020/) • [2021](./2021/) • [2022](./2022/) • [2023](./2023/) • [2024](./2024/) • [2025](./2025/)
 
-## About Advent of Code
-Advent of Code challenges are great for improving problem-solving skills, exploring algorithms, and learning new programming concepts. You can check out the official site and join the fun: [Advent of Code](https://adventofcode.com/).
+## How this works
 
----
+- Each day folder (e.g. `2024/1/`) may contain:
+  - `ss.py` — silver solution (counts as 0.5 star)
+  - `gs.py` — gold solution (counts as 0.5 star)
 
-Feel free to explore, share feedback, or suggest improvements.  
-Happy coding! 🎅🌟
+## Progress screenshot
+
+The per-year `README.md` files include a placeholder image link that will display the progress screenshot if you add an image named `progress.png` in the corresponding year folder (e.g. `2024/progress.png`). It is usually showing a reference to christmas or from the avdent of code story of that year.
