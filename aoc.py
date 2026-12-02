@@ -105,8 +105,8 @@ def outputing(year=2024, day=1, part=1, answer=None):
         return f"Error: Unable to submit the answer. Details: {str(e)}"
     
 
-for day in range(2, 13):
+for day in range(2, 3):
     print(f"Fetching input for day {day}...")
-    inputing(year=2025, day=day)
+    inputing(year=2026, day=day)
 
 #print(outputing(year=2015, day=13, part=1, answer=822))
