@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: No puzzle inputs committed
+        run: python3 scripts/check_no_inputs.py
+      - name: Lint tooling
+        run: uv run ruff check src tests scripts && uv run ruff format --check src tests scripts
+      - name: Test tooling
+        run: uv run pytest
+      - name: READMEs match stars.json
+        run: |
+          uv run aoc progress --offline
+          git diff --exit-code -- README.md '*/README.md' \
+            || (echo "::error::Run 'uv run aoc progress --offline' and commit the result" && exit 1)

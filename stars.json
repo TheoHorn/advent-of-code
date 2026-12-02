@@ -1,0 +1,238 @@
+{
+  "years": {
+    "2015": {
+      "stars": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 2,
+        "11": 2,
+        "12": 2,
+        "13": 2,
+        "14": 2,
+        "15": 2,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "19": 2,
+        "20": 2,
+        "21": 2,
+        "22": 2,
+        "23": 2,
+        "24": 2,
+        "25": 2
+      },
+      "titles": {
+        "1": "Not Quite Lisp",
+        "2": "I Was Told There Would Be No Math",
+        "3": "Perfectly Spherical Houses in a Vacuum",
+        "4": "The Ideal Stocking Stuffer",
+        "5": "Doesn't He Have Intern-Elves For This?",
+        "6": "Probably a Fire Hazard",
+        "7": "Some Assembly Required",
+        "8": "Matchsticks",
+        "9": "All in a Single Night",
+        "10": "Elves Look, Elves Say",
+        "11": "Corporate Policy",
+        "12": "JSAbacusFramework.io",
+        "13": "Knights of the Dinner Table",
+        "14": "Reindeer Olympics",
+        "15": "Science for Hungry People",
+        "16": "Aunt Sue",
+        "17": "No Such Thing as Too Much",
+        "18": "Like a GIF For Your Yard",
+        "19": "Medicine for Rudolph",
+        "20": "Infinite Elves and Infinite Houses",
+        "21": "RPG Simulator 20XX",
+        "22": "Wizard Simulator 20XX",
+        "23": "Opening the Turing Lock",
+        "24": "It Hangs in the Balance",
+        "25": "Let It Snow"
+      }
+    },
+    "2016": {
+      "stars": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 2
+      },
+      "titles": {
+        "1": "No Time for a Taxicab",
+        "2": "Bathroom Security",
+        "3": "Squares With Three Sides",
+        "4": "Security Through Obscurity",
+        "5": "How About a Nice Game of Chess?",
+        "6": "Signals and Noise",
+        "7": "Internet Protocol Version 7",
+        "8": "Two-Factor Authentication",
+        "9": "Explosives in Cyberspace",
+        "10": "Balance Bots"
+      }
+    },
+    "2017": {
+      "stars": {},
+      "titles": {}
+    },
+    "2018": {
+      "stars": {},
+      "titles": {}
+    },
+    "2019": {
+      "stars": {},
+      "titles": {}
+    },
+    "2020": {
+      "stars": {},
+      "titles": {}
+    },
+    "2021": {
+      "stars": {},
+      "titles": {}
+    },
+    "2022": {
+      "stars": {},
+      "titles": {}
+    },
+    "2023": {
+      "stars": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 2,
+        "11": 2,
+        "12": 2,
+        "13": 2,
+        "14": 2,
+        "15": 2,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "19": 2
+      },
+      "titles": {
+        "1": "Trebuchet?!",
+        "2": "Cube Conundrum",
+        "3": "Gear Ratios",
+        "4": "Scratchcards",
+        "5": "If You Give A Seed A Fertilizer",
+        "6": "Wait For It",
+        "7": "Camel Cards",
+        "8": "Haunted Wasteland",
+        "9": "Mirage Maintenance",
+        "10": "Pipe Maze",
+        "11": "Cosmic Expansion",
+        "12": "Hot Springs",
+        "13": "Point of Incidence",
+        "14": "Parabolic Reflector Dish",
+        "15": "Lens Library",
+        "16": "The Floor Will Be Lava",
+        "17": "Clumsy Crucible",
+        "18": "Lavaduct Lagoon",
+        "19": "Aplenty"
+      }
+    },
+    "2024": {
+      "stars": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 2,
+        "11": 2,
+        "12": 2,
+        "13": 2,
+        "14": 2,
+        "15": 2,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "19": 2,
+        "20": 2,
+        "21": 2,
+        "22": 2,
+        "23": 2,
+        "24": 2,
+        "25": 2
+      },
+      "titles": {
+        "1": "Historian Hysteria",
+        "2": "Red-Nosed Reports",
+        "3": "Mull It Over",
+        "4": "Ceres Search",
+        "5": "Print Queue",
+        "6": "Guard Gallivant",
+        "7": "Bridge Repair",
+        "8": "Resonant Collinearity",
+        "9": "Disk Fragmenter",
+        "10": "Hoof It",
+        "11": "Plutonian Pebbles",
+        "12": "Garden Groups",
+        "13": "Claw Contraption",
+        "14": "Restroom Redoubt",
+        "15": "Warehouse Woes",
+        "16": "Reindeer Maze",
+        "17": "Chronospatial Computer",
+        "18": "RAM Run",
+        "19": "Linen Layout",
+        "20": "Race Condition",
+        "21": "Keypad Conundrum",
+        "22": "Monkey Market",
+        "23": "LAN Party",
+        "24": "Crossed Wires",
+        "25": "Code Chronicle"
+      }
+    },
+    "2025": {
+      "stars": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2
+      },
+      "titles": {
+        "1": "Secret Entrance",
+        "2": "Gift Shop",
+        "3": "Lobby",
+        "4": "Printing Department",
+        "5": "Cafeteria",
+        "6": "Trash Compactor"
+      }
+    },
+    "2026": {
+      "stars": {
+        "1": 2,
+        "2": 2
+      },
+      "titles": {
+        "1": "Dusty Shed",
+        "2": "Fulminating Farmland"
+      }
+    }
+  }
+}

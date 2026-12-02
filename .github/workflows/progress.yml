@@ -1,0 +1,32 @@
+# Refreshes stars.json and the READMEs from adventofcode.com.
+# Needs a repository secret AOC_SESSION (your session cookie). Without it, this job is skipped.
+name: Update progress
+
+on:
+  schedule:
+    - cron: "30 6 1-25 12 *" # every morning during the event
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  progress:
+    runs-on: ubuntu-latest
+    env:
+      AOC_SESSION: ${{ secrets.AOC_SESSION }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        if: env.AOC_SESSION != ''
+      - name: Refresh progress
+        if: env.AOC_SESSION != ''
+        run: uv run --no-dev aoc progress --titles
+      - name: Commit
+        if: env.AOC_SESSION != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stars.json README.md '*/README.md'
+          git diff --cached --quiet || git commit -m "chore: update progress"
+          git push

@@ -162,7 +162,22 @@ cython_debug/
 *.o
 *.class
 
-*.txt
-*.json
 *.mod
 template.md
+
+# --- Advent of Code -----------------------------------------------------------------------
+# Puzzle inputs are personal and must not be redistributed:
+# https://adventofcode.com/about#faq_copying
+input*.txt
+*.txt
+*.json
+!/stars.json
+
+# Session cookie & local tool state (never commit these)
+session_cookie.txt
+.aoc/
+
+.DS_Store
+.vscode/
+.idea/
+.ruff_cache/

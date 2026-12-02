@@ -1,0 +1,17 @@
+# Install once with:  uv run pre-commit install
+repos:
+  - repo: local
+    hooks:
+      - id: no-puzzle-inputs
+        name: no puzzle inputs or session cookie
+        entry: python3 scripts/check_no_inputs.py
+        language: system
+        pass_filenames: true
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.6.9
+    hooks:
+      # Lint/format the tooling only; solutions are left exactly as written.
+      - id: ruff
+        files: ^(src|tests|scripts)/
+      - id: ruff-format
+        files: ^(src|tests|scripts)/

@@ -1,6 +1,9 @@
-# 🚀 Advent of Code 2019
+# Advent of Code 2019
 
-Summary: ⭐ 0/25 completed — **0.0 / 25.0 stars**
+<!-- progress:start -->
+**0 / 50 ⭐** &nbsp; `░░░░░░░░░░░░░░░░░░░░` 0%
 
-![Progress](./progress.png)
+_Not started yet._
+<!-- progress:end -->
 
+[← All years](../README.md)
